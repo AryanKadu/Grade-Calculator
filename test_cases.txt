@@ -1,0 +1,86 @@
+Grade Calculator Test Cases
+
+Function: gradef(marks)
+Description: Takes an integer marks (0-100) and returns the corresponding grade.
+
+Test Cases:
+
+1. Input: 95
+   Expected Output: A
+   Reason: Marks between 90-100 should return A
+
+2. Input: 90
+   Expected Output: A
+   Reason: Boundary case for A grade
+
+3. Input: 85
+   Expected Output: B
+   Reason: Marks between 80-89 should return B
+
+4. Input: 80
+   Expected Output: B
+   Reason: Boundary case for B grade
+
+5. Input: 75
+   Expected Output: C
+   Reason: Marks between 70-79 should return C
+
+6. Input: 70
+   Expected Output: C
+   Reason: Boundary case for C grade
+
+7. Input: 65
+   Expected Output: D
+   Reason: Marks between 60-69 should return D
+
+8. Input: 60
+   Expected Output: D
+   Reason: Boundary case for D grade
+
+9. Input: 55
+   Expected Output: F
+   Reason: Marks below 60 should return F
+
+10. Input: 0
+    Expected Output: F
+    Reason: Minimum valid marks
+
+11. Input: 59
+    Expected Output: F
+    Reason: Just below D grade boundary
+
+12. Input: 79
+    Expected Output: C
+    Reason: Just below B grade boundary
+
+13. Input: 89
+    Expected Output: B
+    Reason: Just below A grade boundary
+
+14. Input: 69
+    Expected Output: D
+    Reason: Just below C grade boundary
+
+15. Input: 101
+    Expected Output: Invalid Input
+    Reason: Marks above 100 should return Invalid Input
+
+16. Input: -1
+    Expected Output: Invalid Input
+    Reason: Negative marks should return Invalid Input
+
+17. Input: 100
+    Expected Output: A
+    Reason: Maximum valid marks
+
+18. Input: 50
+    Expected Output: F
+    Reason: Mid-range F grade
+
+19. Input: 30
+    Expected Output: F
+    Reason: Low marks
+
+20. Input: 99
+    Expected Output: A
+    Reason: High A grade
